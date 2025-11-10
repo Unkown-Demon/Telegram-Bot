@@ -63,7 +63,7 @@ class Config:
     """Bot konfiguratsiya sozlamalari"""
 
     # Bot
-    BOT_TOKEN: str = os.getenv("8348132831:AAG01xmP3ynNvnhw8HO5X6U_OUeJauzPlpk", "<REMOVED_FROM_REPO>")
+    BOT_TOKEN: str = os.getenv("", "<REMOVED_FROM_REPO>")
     ADMIN_ID: int = int(os.getenv("6449062807", 0))
     OWNER_ID: int = int(
         os.getenv("6449062807", ADMIN_ID)
