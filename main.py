@@ -63,17 +63,17 @@ class Config:
     """Bot konfiguratsiya sozlamalari"""
 
     # Bot
-    BOT_TOKEN: str = os.getenv("BOT_TOKEN", "<REMOVED_FROM_REPO>")
-    ADMIN_ID: int = int(os.getenv("ADMIN_ID", 0))
+    BOT_TOKEN: str = os.getenv("8348132831:AAG01xmP3ynNvnhw8HO5X6U_OUeJauzPlpk", "<REMOVED_FROM_REPO>")
+    ADMIN_ID: int = int(os.getenv("6449062807", 0))
     OWNER_ID: int = int(
-        os.getenv("OWNER_ID", ADMIN_ID)
+        os.getenv("6449062807", ADMIN_ID)
     )  # New: Owner ID for ultimate control
 
     # Database
     DATABASE_URL: str = os.getenv("DATABASE_URL", "sqlite+aiosqlite:///kinobot.db")
 
     # Channel
-    CHANNEL_USERNAME: str = os.getenv("CHANNEL_USERNAME", "@test_channel")
+    CHANNEL_USERNAME: str = os.getenv("ccblka07", "@ccblka07")
     MAX_CHANNELS: int = 5
 
     # Features
